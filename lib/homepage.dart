@@ -11,13 +11,7 @@ class homepage extends StatelessWidget {
   homepage({super.key});
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Colors.black,
-        title: Text(
-          "Home",
-          style: TextStyle(fontSize: 24, color: Colors.white),
-        ),
+    return Scaffold(),
         actions: [
           IconButton(
             icon: Icon(Icons.person, color: Colors.white),
@@ -69,12 +63,7 @@ class homepage extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
-                  children: [
-                    ElevatedButton(
-                      onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (context) => bus()),
+               er: (context) => bus()),
                         );
                       },
                       child: Text("View bus"),
@@ -102,10 +91,7 @@ class homepage extends StatelessWidget {
                     SizedBox(width: 16),
                     ElevatedButton(
                       onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (context) =>student()),
-                        );
+                    
                       },
                       child: Text("View student"),
                     ),
