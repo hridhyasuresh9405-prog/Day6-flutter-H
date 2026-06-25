@@ -49,11 +49,11 @@ class homepage extends StatelessWidget {
             ),
             Center(
               child: Text(
-                "TRACK YOUR BUS WITH EASE",
+                "TRACK YOUR BUS WITH as",
                 style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
               ),
             ),
-            Divider(),
+            // Divider(),
             SizedBox(height: 10),
             Text(
               "DASHBOARD",
